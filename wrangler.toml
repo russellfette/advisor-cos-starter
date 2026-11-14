@@ -1,0 +1,9 @@
+name = "advisor-cos-state"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "advisor-cos-state"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"   # printed by: npx wrangler d1 create advisor-cos-state
+migrations_dir = "migrations"

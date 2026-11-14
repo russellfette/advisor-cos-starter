@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+deploy-live-test-*.sh
+wrangler.toml.template
+publish-repo-*.sh
