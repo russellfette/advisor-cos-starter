@@ -44,5 +44,5 @@ All three are untracked and ignored by git, on the founder's Mac only. Do not de
 | Script | Status |
 |---|---|
 | `publish-repo-2026-11-13.sh` | Spent. Ran the leak scan and published this repository on 2026-11-13. |
-| `deploy-live-test-2026-11-11.sh` | Spent. One live test on the separate test account; it prompts for that account's token. |
-| `revoke-test-credentials-2026-11-14.sh` | Spent. Revoked the test connector credentials on 2026-11-14. |
+| `deploy-live-test-2026-11-11.sh` | Presumed spent (dated 2026-11-11; run status not found). Live test on the separate test account; it prompts for that account's token. |
+| `revoke-test-credentials-2026-11-14.sh` | Presumed spent (dated 2026-11-14; run status not found). Revokes the test connector credentials. |
